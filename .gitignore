@@ -11,3 +11,7 @@ wheels/
 
 # Users
 game_state.jsonl
+game_events.jsonl
+pyproject.toml
+uv.lock
+.python-version
